@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test_Iterator_4" tests="4" skipped="0" failures="0" errors="0" timestamp="2025-11-04T18:08:39.193Z" hostname="DESKTOP-A6DB73K" time="0.036">
+  <properties/>
+  <testcase name="can_iterate_by_sentences()" classname="Test_Iterator_4" time="0.022"/>
+  <testcase name="cannot_iterate_over_empty_string()" classname="Test_Iterator_4" time="0.005"/>
+  <testcase name="can_iterate_by_regex()" classname="Test_Iterator_4" time="0.002"/>
+  <testcase name="can_iterate_by_numbers()" classname="Test_Iterator_4" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
